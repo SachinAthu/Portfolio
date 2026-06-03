@@ -79,7 +79,7 @@ export const WORK_EXPERIENCE = [
     key: "1",
     title: "Full-stack Developer",
     company: "Freelance",
-    date: "April 2023 - Present",
+    date: "November 2024 - Present",
     description:
       "Currently working as a freelance developing web and mobile applications.",
     technologies: [
