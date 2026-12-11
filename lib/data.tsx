@@ -94,7 +94,6 @@ export const WORK_EXPERIENCE = [
       "Tailwind",
       "GSAP",
       "Node.js",
-      "Flutter",
       "React Native",
       "Docker",
       "GCP",
@@ -159,7 +158,6 @@ export const TECH_STACK: TechStackType[] = [
 
   { title: "Python", categories: ["backend"] },
   { title: "Node.js", categories: ["backend"] },
-  { title: "Django REST Framework", categories: ["backend"] },
   { title: "MongoDB", categories: ["backend"] },
   { title: "MySQL", categories: ["backend"] },
   { title: "Firebase", categories: ["backend", "other"] },
@@ -167,9 +165,7 @@ export const TECH_STACK: TechStackType[] = [
   { title: "GraphQL", categories: ["backend"] },
 
   { title: "Next.js", categories: ["frontend", "backend"] },
-  { title: "Django", categories: ["frontend", "backend"] },
 
-  { title: "Flutter", categories: ["mobile"] },
   { title: "React Native", categories: ["mobile"] },
   { title: "Expo", categories: ["mobile"] },
 
