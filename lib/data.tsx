@@ -9,6 +9,7 @@ import {
   IoLogoLinkedin,
 } from "react-icons/io";
 import { SiCodepen, SiGithub, SiHackerrank, SiLeetcode } from "react-icons/si";
+import { FaLink } from "react-icons/fa6";
 
 import { MusicTrackType, NavLinkType, TechStackType, WorkType } from "./types";
 
@@ -163,6 +164,7 @@ export const TECH_STACK: TechStackType[] = [
   { title: "Firebase", categories: ["backend", "other"] },
   { title: "Express.js", categories: ["backend"] },
   { title: "GraphQL", categories: ["backend"] },
+  { title: "NestJS", categories: ["backend"] },
 
   { title: "Next.js", categories: ["frontend", "backend"] },
 
@@ -648,6 +650,12 @@ export const SOCIAL_LINKS = [
     title: "LinkedIn",
     link: "https://www.linkedin.com/in/sachinathu/",
     icon: <IoLogoLinkedin />,
+  },
+  {
+    id: "sl_zinnhub",
+    title: "Zinn Hub",
+    link: "https://zinnhub.com/freelancers/sachin-a/",
+    icon: <FaLink />,
   },
   {
     id: "sl_codepen",

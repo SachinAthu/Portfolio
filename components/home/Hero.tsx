@@ -1,7 +1,8 @@
-import { CustomLink, Section } from "..";
+import { CustomLink, MiniToolTip, Section } from "..";
 
 import { SiGithub } from "react-icons/si";
 import { IoLogoLinkedin } from "react-icons/io";
+import { FaLink } from "react-icons/fa6";
 
 export default function Hero() {
   return (
@@ -23,24 +24,39 @@ export default function Hero() {
           </div>
 
           <div className="flex flex-wrap items-center justify-end gap-3">
-            <CustomLink
-              id="heroSocialGithubLink"
-              href="https://github.com/SachinAthu"
-              target="_blank"
-              className="p-3"
-              icon
-              aria-label="Github account">
-              <SiGithub />
-            </CustomLink>
-            <CustomLink
-              id="heroSocialLinkedinLink"
-              href="https://www.linkedin.com/in/sachinathu/"
-              target="_blank"
-              className="p-3"
-              icon
-              aria-label="LinkedIn account">
-              <IoLogoLinkedin />
-            </CustomLink>
+            <MiniToolTip toolTip="GitHub">
+              <CustomLink
+                id="heroSocialGithubLink"
+                href="https://github.com/SachinAthu"
+                target="_blank"
+                className="p-3"
+                icon
+                aria-label="Github account">
+                <SiGithub />
+              </CustomLink>
+            </MiniToolTip>
+            <MiniToolTip toolTip="LinkedIn">
+              <CustomLink
+                id="heroSocialLinkedinLink"
+                href="https://www.linkedin.com/in/sachinathu/"
+                target="_blank"
+                className="p-3"
+                icon
+                aria-label="LinkedIn account">
+                <IoLogoLinkedin />
+              </CustomLink>
+            </MiniToolTip>
+            <MiniToolTip toolTip="Zinn Hub">
+              <CustomLink
+                id="heroSocialZinnHubLink"
+                href="https://zinnhub.com/freelancers/sachin-a/"
+                target="_blank"
+                className="p-3"
+                icon
+                aria-label="Zinn Hub profile">
+                <FaLink />
+              </CustomLink>
+            </MiniToolTip>
           </div>
         </div>
 

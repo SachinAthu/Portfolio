@@ -3,6 +3,7 @@ export { default as ErrorCom } from "./ErrorCom";
 export { default as PageLoader } from "./PageLoader";
 export { default as AnimGrid } from "./AnimGrid";
 export { default as ToolTip } from "./ToolTip";
+export { default as MiniToolTip } from "./MiniToolTip";
 export { default as Welcome } from "./Welcome";
 export { default as Footer } from "./Footer";
 export { default as Section } from "./Section";
